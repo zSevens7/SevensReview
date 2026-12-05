@@ -575,6 +575,14 @@ assetPath: "/assets/26/SuperMarioWorld/frontpage.png",
   assetPath: "/assets/26/ZeldaOcarinaRemake/frontpage.png",
 },
 
+{
+  name: "GTA VI",
+  note: 98,
+  date: "2026-12-05",
+  description: "A Rockstar apresenta um novo GTA com um mundo aberto imenso, lindo e cheio de coisas para fazer, rendendo uma jogatina superior a 60 horas sem enjoar.",
+  path: "/jogos/gta-vi",
+  assetPath: "/assets/26/GTAVI/frontpage.png",
+},
 
 
 
