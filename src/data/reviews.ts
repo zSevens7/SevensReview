@@ -584,6 +584,15 @@ assetPath: "/assets/26/SuperMarioWorld/frontpage.png",
   assetPath: "/assets/26/GTAVI/frontpage.png",
 },
 
+{
+  name: "The Wolf Among Us Remastered",
+  note: 87,
+  date: "2026-12-09",
+  description: "Preparando o terreno para a sequência, a Telltale Games relança The Wolf Among Us em uma versão mais bonita, mostrando por que é um dos maiores jogos interativos.",
+  path: "/jogos/the-wolf-among-us-remastered",
+  assetPath: "/assets/26/TheWolfAmongUs/frontpage.png",
+},
+
 
 
 
