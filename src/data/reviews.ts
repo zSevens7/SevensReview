@@ -593,6 +593,15 @@ assetPath: "/assets/26/SuperMarioWorld/frontpage.png",
   assetPath: "/assets/26/TheWolfAmongUs/frontpage.png",
 },
 
+{
+  name: "Stage Tour",
+  note: 82,
+  date: "2026-12-17",
+  description: "Depois de mais de 10 anos de espera, o espírito de Guitar Hero volta aos tempos modernos com excelente qualidade musical, mas ainda precisando de mais polimento.",
+  path: "/jogos/stage-tour",
+  assetPath: "/assets/26/StageTour/frontpage.png",
+},
+
 
 
 

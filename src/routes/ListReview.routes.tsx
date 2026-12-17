@@ -80,6 +80,7 @@ const PhantomBladeZero = lazy(() => import('../pages/jogos/PhantomBladeZero')); 
 const ZeldaOcarinaRemake = lazy(() => import('../pages/jogos/ZeldaOcarinaRemake')); // ← NOVO!
 const GTAVI = lazy(() => import('../pages/jogos/GTAVI')); // ← NOVO!
 const TheWolfAmongUsRemastered = lazy(() => import('../pages/jogos/TheWolfAmongUsRemastered')); // ← NOVO!
+const StageTour = lazy(() => import('../pages/jogos/StageTour')); // ← NOVO!
 
 
 const ListReviewRoutes: React.FC = () => (
@@ -165,6 +166,7 @@ const ListReviewRoutes: React.FC = () => (
       <Route path="/jogos/zelda-ocarina-remake" element={<ZeldaOcarinaRemake />} /> {/* ← NOVO! */}
       <Route path="/jogos/gta-vi" element={<GTAVI />} /> {/* ← NOVO! */}
       <Route path="/jogos/the-wolf-among-us-remastered" element={<TheWolfAmongUsRemastered />} /> {/* ← NOVO! */}
+      <Route path="/jogos/stage-tour" element={<StageTour />} /> {/* ← NOVO! */}
 
     </Routes>
   </Suspense>
